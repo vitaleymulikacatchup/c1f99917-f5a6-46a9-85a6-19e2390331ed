@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+  }
+}
+
+@layer components {
+  .auto-logo {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: white;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .ria-logo {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .search-form {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    border-radius: 8px;
+    padding: 20px;
+  }
+  
+  .search-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+  
+  .search-button {
+    @apply bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded-md transition-colors duration-200;
+  }
+  
+  .brand-logo {
+    @apply w-12 h-12 object-contain grayscale hover:grayscale-0 transition-all duration-200;
+  }
+  
+  .cookie-banner {
+    @apply fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-4 shadow-lg z-50;
+  }
+}
